@@ -1,7 +1,7 @@
 # Version Control & Change Management Log
 
 **Repository:** `https://github.com/ankitpokharel00/hospital-appointment-booking-system-docs`  
-**Agile Board:** `https://trello.com/b/pH39ptwj/hospital-appointment-booking-system-agile-board`  
+**Agile Board:** `https://trello.com/b/JTs6OkCB/hospital-appointment-booking-system-agile-board`  
 
 ## 1. Document Revision History
 
@@ -23,9 +23,9 @@
 | `US-03` / `T-103` | Sprint 1 | `AP` | `FR-03` | Done |
 | `US-04` / `T-104` | Sprint 1 | `SN` | `FR-04` | Done |
 | `US-05` / `T-201` | Sprint 2 | `SN` | `FR-05`, `FR-11` | Done |
-| `US-06` / `T-202` | Sprint 2 | `SN` | `FR-06` | Done |
+| `US-06` / `T-202` | Sprint 2 | `AP` | `FR-06` | Done |
 | `US-07` / `T-203` | Sprint 2 | `YH` | `FR-07` | Done |
-| `US-08` / `T-204` | Sprint 2 | `AP` | `FR-08` | Done |
-| `US-09` / `T-205` | Sprint 2 | `YH` | `FR-09` | Done |
-| `US-10` / `T-206` | Sprint 2 | `AP` | `FR-10` | Done |
+| `US-08` / `T-204` | Sprint 2 | `YH` | `FR-08` | Done |
+| `US-09` / `T-205` | Sprint 2 | `AP` | `FR-09` | Done |
+| `US-10` / `T-206` | Sprint 2 | `SN` | `FR-10` | Done |
 | `BUG-01` | QA & Bugs | `SN` | `FR-11` (`V-1.1`) | Resolved |
